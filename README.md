@@ -4,17 +4,14 @@
   <samp>
 I'm Danny Koppenhagen. Frontend Architect, Web Developer, Consultant, Author and Open Source Enthusiast from Berlin (Germany).
   </samp>
-  <br/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=d-koppenhagen&show_icons=true" alt="Danny Koppenhagens Github Stats"></img>
 </p>
 
 ## Angular Buch :closed_book:
 
-Together with [@fmalcher](https://github.com/fmalcher) [@JohannesHoppe](https://github.com/JohannesHoppe) I authored a german book about [Angular](https://angular.io) which is currently available in the fourth edition:
+Together with [@fmalcher](https://github.com/fmalcher) and [@JohannesHoppe](https://github.com/JohannesHoppe) I authored the German book about [Angular](https://angular.dev) with four editions, and our new Angular book available in the first edition:
 
 <p align="center">
-  <a href="https://angular-buch.com"><img src="https://angular-buch.com/assets/img/book-cover-multiple-v4.png" alt="Angular - Das große Praxisbuch – Grundlagen, fortgeschrittene Themen und Best Practices (4. Auflage)"></img></a>
+  <a href="https://angular-buch.com"><img src="https://angular-buch.com/assets/img/book-cover-v1m.png" alt="Angular: Das Praxisbuch – von den Grundlagen bis zur professionellen Entwicklung mit Signals (1. Auflage)" width="250" /></a>
 </p>
 
 ## Current Blog Posts :pencil:
